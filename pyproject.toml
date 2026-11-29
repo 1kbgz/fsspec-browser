@@ -185,6 +185,7 @@ destination = "fsspec_browser/licenses/pnpm.json"
 production-only = true
 
 [tool.hatch.build.hooks.hatch-rs]
+env = { PYO3_BUILD_EXTENSION_MODULE = "1" }
 verbose = true
 abi3 = true
 module = "fsspec_browser"
