@@ -34,7 +34,7 @@ classifiers = [
 
 dependencies = [
     "fsspec",
-    "fsspec-data>=0.9.0,<0.10",
+    "fsspec-data>=0.9.0,<0.12",
     "fsspec-rs>=0.3.0,<0.5",
 ]
 
