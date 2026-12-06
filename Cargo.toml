@@ -10,7 +10,6 @@ path = "rust/python/lib.rs"
 crate-type = ["cdylib"]
 
 [dependencies]
-<<<<<<< before updating
 fsspec_browser_core = { package = "fsspec_browser", path = "./rust", version = "*", features = ["browser"] }
 fsspec_rs = "0.3.0"
 fsspec_rs_bridge = "0.3.0"
@@ -23,10 +22,6 @@ default = ["capi"]
 # Resolve URLs through the shared libfsspec; `direct` keeps a registry inside this extension (Pyodide).
 capi = ["dep:fsspec_sys"]
 direct = []
-=======
-fsspec_browser = { path = "./rust", version = "*" }
-pyo3 = { version = "0.30.1", features = ["abi3", "multiple-pymethods"] }
->>>>>>> after updating
 
 [profile.release]
 panic = 'abort'
