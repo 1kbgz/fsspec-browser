@@ -467,7 +467,7 @@ impl BrowserBackend for FsspecBackend {
                     let sample_size = INFERENCE_BYTES.min(byte_limit.max(1));
                     let sample = self.fs.cat_file(path, Some(0), Some(sample_size as i64))?;
                     DEFAULT_REGISTRY
-                        .get(format)
+                        .get(&format)
                         .and_then(|codec| {
                             codec.infer_schema(
                                 &sample,
@@ -483,7 +483,7 @@ impl BrowserBackend for FsspecBackend {
                 let reader = self.fs.open(path, OpenMode::Read, None)?;
                 let page = decode_tabular_preview(
                     Box::new(reader),
-                    format,
+                    &format,
                     schema,
                     offset,
                     row_limit,
@@ -541,8 +541,8 @@ fn parse_schema_option(value: &str) -> Result<(String, SchemaReference), String>
         .ok_or_else(|| format!("expected --schema PATTERN=[FORMAT:]URL, got {value}"))?;
     let reference = match url.split_once(':') {
         Some((format, rest)) => match SchemaFormat::parse(format) {
+            Ok(SchemaFormat::Named(_)) | Err(_) => SchemaReference::new(url),
             Ok(format) => SchemaReference::new(rest).with_format(format),
-            Err(_) => SchemaReference::new(url),
         },
         None => SchemaReference::new(url),
     };
@@ -575,7 +575,7 @@ fn glob_matches(pattern: &str, path: &str) -> bool {
 
 fn decode_tabular_preview(
     reader: Box<dyn CodecReader>,
-    format: DataFormat,
+    format: &DataFormat,
     schema: Option<SchemaRef>,
     offset: usize,
     row_limit: usize,
@@ -1696,7 +1696,8 @@ fn bytes_to_preview_lines(bytes: &[u8], truncated: bool) -> Vec<String> {
         return vec![format!("binary file, {} preview bytes", bytes.len())];
     }
     if !truncated {
-        if let Ok(value) = serde_json::from_slice::<serde_json::Value>(bytes) {
+        if let Ok(mut value) = serde_json::from_slice::<serde_json::Value>(bytes) {
+            value.sort_all_objects();
             if let Some(lines) = json_table_lines(&value) {
                 return lines;
             }
@@ -2329,13 +2330,13 @@ mod tests {
 
         for format in [DataFormat::Arrow, DataFormat::Parquet] {
             let encoded = DEFAULT_REGISTRY
-                .get(format)
+                .get(&format)
                 .unwrap()
                 .encode(schema.clone(), &[batch.clone()])
                 .unwrap();
             let first = decode_tabular_preview(
                 Box::new(Cursor::new(encoded.clone())),
-                format,
+                &format,
                 None,
                 0,
                 2,
@@ -2344,7 +2345,7 @@ mod tests {
             .unwrap();
             let limit_error = decode_tabular_preview(
                 Box::new(Cursor::new(encoded.clone())),
-                format,
+                &format,
                 None,
                 0,
                 2,
@@ -2353,7 +2354,7 @@ mod tests {
             .unwrap_err();
             let second = decode_tabular_preview(
                 Box::new(Cursor::new(encoded)),
-                format,
+                &format,
                 None,
                 2,
                 2,

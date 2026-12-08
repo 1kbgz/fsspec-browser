@@ -552,7 +552,8 @@ def test_preview_database_relation_and_sql(tmp_path):
         def describe(self, path):
             return Node(path, [Facet.CHILDREN, Facet.TABLE, Facet.METADATA])
 
-        def scan(self, path, *, batch_size=1024, row_limit=None, byte_limit=None):
+        def scan(self, path, *, request=None, batch_size=1024, row_limit=None, byte_limit=None):
+            assert request is None
             assert (path, row_limit) == ("/main/sales_by_region", 3)
             return pa.RecordBatchReader.from_batches(sales.schema, sales.to_batches(max_chunksize=batch_size))
 
@@ -625,7 +626,8 @@ def _catalog_fs():
         def children(self, path):
             return [self.describe(entry["name"]) for entry in self.ls(path)]
 
-        def scan(self, path, *, batch_size=1024, row_limit=None, byte_limit=None):
+        def scan(self, path, *, request=None, batch_size=1024, row_limit=None, byte_limit=None):
+            assert request is None
             return pa.RecordBatchReader.from_batches(rows.schema, rows.to_batches(max_chunksize=2))
 
         def metadata(self, path):
