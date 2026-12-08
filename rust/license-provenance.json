@@ -385,6 +385,216 @@
       "path": "LICENSE-APACHE",
       "origin": "https://raw.githubusercontent.com/rustls/rustls-platform-verifier/252e25161a91af476cbea620e29d277592d27ec7/LICENSE-APACHE",
       "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "package": "blosc-src",
+      "version": "0.3.8",
+      "path": "LICENSE.txt",
+      "origin": "https://raw.githubusercontent.com/Blosc/c-blosc/eac98a69d790938c8f79d6707288f07fcf31b2e8/LICENSE.txt",
+      "sha256": "22623131a9b9f6a86a4dc6b9bccbb1d2aeb390df86bca00fc727af24735c2fae"
+    },
+    {
+      "package": "fsspec_data",
+      "version": "0.12.0",
+      "path": "LICENSE",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-data/983adbabc138537d965eac126d47bb118b506e22/LICENSE",
+      "sha256": "7cb572d4a9535d81e1b9187f31d5e60c5459cb4d47f4c61b330d25da14002650"
+    },
+    {
+      "package": "fsspec_rs",
+      "version": "0.5.0",
+      "path": "LICENSE",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-rs/cd8b2cdb4cdf849c4da2cffb1335a9ef63d2bdfb/LICENSE",
+      "sha256": "342d89813d1d45d0ab63dd908ae9a43130f3c5ea52b2dd55726bda3deb7009ef"
+    },
+    {
+      "package": "fsspec_rs_bridge",
+      "version": "0.5.0",
+      "path": "LICENSE",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-rs/cd8b2cdb4cdf849c4da2cffb1335a9ef63d2bdfb/LICENSE",
+      "sha256": "342d89813d1d45d0ab63dd908ae9a43130f3c5ea52b2dd55726bda3deb7009ef"
+    },
+    {
+      "package": "fsspec_sys",
+      "version": "0.5.0",
+      "path": "LICENSE",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-rs/cd8b2cdb4cdf849c4da2cffb1335a9ef63d2bdfb/LICENSE",
+      "sha256": "342d89813d1d45d0ab63dd908ae9a43130f3c5ea52b2dd55726bda3deb7009ef"
+    },
+    {
+      "package": "quick_cache",
+      "version": "0.6.24",
+      "path": "LICENCE.md",
+      "origin": "https://raw.githubusercontent.com/arthurprs/quick-cache/3a1461084b86ce433198e44bcf16aa07837eaa6e/LICENCE.md",
+      "sha256": "c845c85aa74d7eb1fb6848d2d96360a5edfe51dfbacbf96d7bb5193951e79b1a"
+    },
+    {
+      "package": "rayon_iter_concurrent_limit",
+      "version": "0.2.0",
+      "path": "LICENCE-MIT",
+      "origin": "https://raw.githubusercontent.com/LDeakin/rayon_iter_concurrent_limit/a0727d5ccc19a79b80e9fbf6dfb5dc3bb454bd90/LICENCE-MIT",
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+    },
+    {
+      "package": "rayon_iter_concurrent_limit",
+      "version": "0.2.0",
+      "path": "LICENCE-APACHE",
+      "origin": "https://raw.githubusercontent.com/LDeakin/rayon_iter_concurrent_limit/a0727d5ccc19a79b80e9fbf6dfb5dc3bb454bd90/LICENCE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "package": "snappy_src",
+      "version": "0.2.7+snappy.1.3.1",
+      "path": "LICENCE-MIT",
+      "origin": "https://raw.githubusercontent.com/LDeakin/rust_snappy_src/3578142b8ae0852768f0225ba101fce3854e9bb3/LICENCE-MIT",
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+    },
+    {
+      "package": "snappy_src",
+      "version": "0.2.7+snappy.1.3.1",
+      "path": "LICENCE-APACHE",
+      "origin": "https://raw.githubusercontent.com/LDeakin/rust_snappy_src/3578142b8ae0852768f0225ba101fce3854e9bb3/LICENCE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "package": "unsafe_cell_slice",
+      "version": "0.2.4",
+      "path": "LICENCE-MIT",
+      "origin": "https://raw.githubusercontent.com/LDeakin/unsafe_cell_slice/3222ad0a758125646559fe2e6b8479bd38dddcc3/LICENCE-MIT",
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+    },
+    {
+      "package": "unsafe_cell_slice",
+      "version": "0.2.4",
+      "path": "LICENCE-APACHE",
+      "origin": "https://raw.githubusercontent.com/LDeakin/unsafe_cell_slice/3222ad0a758125646559fe2e6b8479bd38dddcc3/LICENCE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "package": "zarrs",
+      "version": "0.23.14",
+      "path": "LICENCE-MIT",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/f2c77ea616507cd5837f32eafb4f4bf317db8896/LICENCE-MIT",
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+    },
+    {
+      "package": "zarrs",
+      "version": "0.23.14",
+      "path": "LICENCE-APACHE",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/f2c77ea616507cd5837f32eafb4f4bf317db8896/LICENCE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "package": "zarrs_chunk_grid",
+      "version": "0.5.1",
+      "path": "LICENCE-MIT",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/373cdb21c6a4bbfe05d79fc1b9bd7c12e6f8177e/LICENCE-MIT",
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+    },
+    {
+      "package": "zarrs_chunk_grid",
+      "version": "0.5.1",
+      "path": "LICENCE-APACHE",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/373cdb21c6a4bbfe05d79fc1b9bd7c12e6f8177e/LICENCE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "package": "zarrs_chunk_key_encoding",
+      "version": "0.2.0",
+      "path": "LICENCE-MIT",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/0a473428142e605435c740fceae25e974d3f9c5a/LICENCE-MIT",
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+    },
+    {
+      "package": "zarrs_chunk_key_encoding",
+      "version": "0.2.0",
+      "path": "LICENCE-APACHE",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/0a473428142e605435c740fceae25e974d3f9c5a/LICENCE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "package": "zarrs_codec",
+      "version": "0.2.1",
+      "path": "LICENCE-MIT",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/da24e7f4b1e3d95df5c5a3bb8cadc837531aa1b3/LICENCE-MIT",
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+    },
+    {
+      "package": "zarrs_codec",
+      "version": "0.2.1",
+      "path": "LICENCE-APACHE",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/da24e7f4b1e3d95df5c5a3bb8cadc837531aa1b3/LICENCE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "package": "zarrs_data_type",
+      "version": "0.9.0",
+      "path": "LICENCE-MIT",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/0a473428142e605435c740fceae25e974d3f9c5a/LICENCE-MIT",
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+    },
+    {
+      "package": "zarrs_data_type",
+      "version": "0.9.0",
+      "path": "LICENCE-APACHE",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/0a473428142e605435c740fceae25e974d3f9c5a/LICENCE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "package": "zarrs_metadata",
+      "version": "0.7.5",
+      "path": "LICENCE-MIT",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/3b944c57a0b7af127ae73ea250d3ffce60e51f0b/LICENCE-MIT",
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+    },
+    {
+      "package": "zarrs_metadata",
+      "version": "0.7.5",
+      "path": "LICENCE-APACHE",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/3b944c57a0b7af127ae73ea250d3ffce60e51f0b/LICENCE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "package": "zarrs_metadata_ext",
+      "version": "0.4.4",
+      "path": "LICENCE-MIT",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/fc19cac73d571b1c754f4baa27b1f63fecdc3365/LICENCE-MIT",
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+    },
+    {
+      "package": "zarrs_metadata_ext",
+      "version": "0.4.4",
+      "path": "LICENCE-APACHE",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/fc19cac73d571b1c754f4baa27b1f63fecdc3365/LICENCE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "package": "zarrs_plugin",
+      "version": "0.4.1",
+      "path": "LICENCE-MIT",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/0a473428142e605435c740fceae25e974d3f9c5a/LICENCE-MIT",
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+    },
+    {
+      "package": "zarrs_plugin",
+      "version": "0.4.1",
+      "path": "LICENCE-APACHE",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/0a473428142e605435c740fceae25e974d3f9c5a/LICENCE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "package": "zarrs_storage",
+      "version": "0.4.5",
+      "path": "LICENCE-MIT",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/4751d388c0a5d3ceab01ad75eaca59d2bb21afa8/LICENCE-MIT",
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+    },
+    {
+      "package": "zarrs_storage",
+      "version": "0.4.5",
+      "path": "LICENCE-APACHE",
+      "origin": "https://raw.githubusercontent.com/zarrs/zarrs/4751d388c0a5d3ceab01ad75eaca59d2bb21afa8/LICENCE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
     }
   ]
 }
