@@ -1194,9 +1194,9 @@ dependencies = [
 
 [[package]]
 name = "fsspec_data"
-version = "0.12.0"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3d4b2b1f407c32fcdced494f09f1e38aaf4486ea694c0a2a97c8526b5fe66787"
+checksum = "a9d8850f4179171867c3f1a9855eded21e5b398459edd606c31c3e18b404aa85"
 dependencies = [
  "arrow",
  "arrow-avro",
