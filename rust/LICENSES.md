@@ -24,7 +24,7 @@ requirements. Dependency updates with new missing texts fail rather than reusing
 - vtparse 0.6.2 and wezterm-input-types 0.1.0: repository LICENSE.md at each published crate's VCS commit.
 - winapi-i686-pc-windows-gnu and winapi-x86_64-pc-windows-gnu 0.4.0: original repository LICENSE-MIT and LICENSE-APACHE plus published source copyright notices.
 
-The fsspec-data 0.12.0 and fsspec-rs 0.5.0 entries use the repository LICENSE at the revision recorded in each crate. The Zarr crates, quick_cache, rayon_iter_concurrent_limit, snappy_src and unsafe_cell_slice use their repository license files at the corresponding revision. For blosc-src 0.3.8 the override supplies the BSD notice from its pinned c-blosc submodule. The wrapper declares BSD-3-Clause and does not distribute a separate license file.
+The fsspec-data 0.12.0, fsspec-data 0.13.0 and fsspec-rs 0.5.0 entries use the repository LICENSE at the revision recorded in each crate. The Zarr crates, quick_cache, rayon_iter_concurrent_limit, snappy_src and unsafe_cell_slice use their repository license files at the corresponding revision. For blosc-src 0.3.8 the override supplies the BSD notice from its pinned c-blosc submodule. The wrapper declares BSD-3-Clause and does not distribute a separate license file.
 
 The winapi import-library crates omit license files and VCS metadata. Their published manifests,
 build scripts, and library sources match commit
