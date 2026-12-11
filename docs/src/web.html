@@ -137,6 +137,9 @@
   <li class="fd-toc-item" data-depth="1">
     <a href="#browse-a-duckdb-database">Browse a DuckDB database</a>
   </li>
+  <li class="fd-toc-item" data-depth="1">
+    <a href="#browse-daily-manifest-tables">Browse daily manifest tables</a>
+  </li>
 </ul>
 </div>
   </div>
@@ -190,6 +193,26 @@ file. Set the download destination and preview limits at launch:</p>
 <p>For your own database, pass its file path with <code class="docutils literal notranslate"><span class="pre">-o</span> <span class="pre">database=...</span></code>. Consult the
 <a class="reference internal" href="cli.html"><span class="std std-doc">command-line reference</span></a> for defaults and the scope of preview limits.</p>
 </section>
+<section id="browse-daily-manifest-tables">
+<h2>Browse daily manifest tables<a class="headerlink" href="#browse-daily-manifest-tables" title="Link to this heading">¶</a></h2>
+<p>With a version of fsspec-data that provides <code class="docutils literal notranslate"><span class="pre">ManifestDataset</span></code>, start a browser
+for the live and archived partition roots.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">fsspec_browser.web</span><span class="w"> </span><span class="kn">import</span> <span class="n">create_server</span><span class="p">,</span> <span class="n">create_state</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">fsspec_data</span><span class="w"> </span><span class="kn">import</span> <span class="n">ManifestDataset</span>
+
+<span class="n">prices</span> <span class="o">=</span> <span class="n">ManifestDataset</span><span class="p">({</span><span class="s2">"live"</span><span class="p">:</span> <span class="s2">"/data/prices/live"</span><span class="p">,</span> <span class="s2">"archive"</span><span class="p">:</span> <span class="s2">"s3://prices/archive"</span><span class="p">})</span>
+<span class="n">state</span> <span class="o">=</span> <span class="n">create_state</span><span class="p">(</span>
+    <span class="s2">"dataview://"</span><span class="p">,</span>
+    <span class="n">storage_options</span><span class="o">=</span><span class="p">{</span><span class="s2">"source"</span><span class="p">:</span> <span class="n">prices</span><span class="p">,</span> <span class="s2">"mapping"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"table"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"parquet"</span><span class="p">],</span> <span class="s2">"metadata"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"json"</span><span class="p">]}},</span>
+<span class="p">)</span>
+<span class="k">with</span> <span class="n">create_server</span><span class="p">(</span><span class="s2">"127.0.0.1"</span><span class="p">,</span> <span class="mi">8765</span><span class="p">,</span> <span class="n">state</span><span class="p">)</span> <span class="k">as</span> <span class="n">server</span><span class="p">:</span>
+    <span class="n">server</span><span class="o">.</span><span class="n">serve_forever</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>Open <code class="docutils literal notranslate"><span class="pre">http://127.0.0.1:8765/</span></code>. Preview <code class="docutils literal notranslate"><span class="pre">rows.parquet</span></code> to page through dates
+in order with the member and generation beside each row. Open a date’s
+<code class="docutils literal notranslate"><span class="pre">.metadata.json</span></code> file for its completion status and the reason it was selected.</p>
+</section>
 </section>
 
 
@@ -233,6 +256,9 @@ file. Set the download destination and preview limits at launch:</p>
   </li>
   <li class="fd-toc-item" data-depth="1">
     <a href="#browse-a-duckdb-database">Browse a DuckDB database</a>
+  </li>
+  <li class="fd-toc-item" data-depth="1">
+    <a href="#browse-daily-manifest-tables">Browse daily manifest tables</a>
   </li>
 </ul>
 
