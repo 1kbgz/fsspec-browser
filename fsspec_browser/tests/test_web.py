@@ -692,3 +692,39 @@ def test_download_file_copies_to_protocol_shaped_path(tmp_path, monkeypatch):
 
     assert Path(result["local_path"]).read_text() == "{}"
     assert Path(result["local_path"]).relative_to(downloads) == Path("some/path/to/file.json")
+
+
+def test_rendered_parquet_preview_reads_one_page_from_source(monkeypatch):
+    from datetime import date
+
+    import pyarrow as pa
+    from fsspec_data import DataSource, Facet, Node
+
+    from fsspec_browser import web
+
+    class Dates(DataSource):
+        def describe(self, path):
+            return Node("rows", [Facet.TABLE])
+
+    def scan_selected(path, *, row_offset, batch_size, row_limit, byte_limit):
+        assert (path, row_offset, batch_size, row_limit, byte_limit) == ("rows", 1, 2, 2, 4096)
+        return [pa.record_batch({"day": [date(2026, 5, 2), date(2026, 5, 3)]})]
+
+    source = Dates()
+    monkeypatch.setattr(source, "scan_selected", scan_selected)
+    state = web.create_state("dataview://", storage_options={"fo": "rows", "source": source}, preview_rows=1, preview_bytes=4096)
+    monkeypatch.setattr(state.fs, "info", lambda path: pytest.fail("sizing a rendered view reads the entire table"))
+    with web.create_server("127.0.0.1", 0, state) as server:
+        thread = Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        try:
+            connection = HTTPConnection("127.0.0.1", server.server_port)
+            connection.request("GET", "/api/preview?path=rows.parquet&offset=1", headers={"X-Fsspec-Browser-Token": server.token})
+            response = connection.getresponse()
+            body = json.load(response)
+            assert response.status == 200, body
+            assert body["rows"] == [{"day": "2026-05-02"}]
+            assert body["continuation"]["value"] == 2
+        finally:
+            server.shutdown()
+            thread.join()

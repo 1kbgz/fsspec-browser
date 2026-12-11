@@ -23,7 +23,7 @@ from typing import TYPE_CHECKING, Any, Literal, TypedDict
 from urllib.parse import parse_qs, unquote, urlparse
 
 import fsspec
-from fsspec_data import DEFAULT_REGISTRY, DataFormat, DataSource, Facet, SchemaFormat, SchemaRef, resolve_schema
+from fsspec_data import DEFAULT_REGISTRY, DataFormat, DataSource, DataViewFileSystem, Facet, SchemaFormat, SchemaRef, resolve_schema
 
 from .sources import as_source, is_kafka_partition, metadata_json, node_preview, previewable, table_rows
 
@@ -120,7 +120,7 @@ def create_state(
     page_size: int = 256,
     preview_bytes: int = MAX_PREVIEW_BYTES,
     preview_rows: int = 20,
-    storage_options: dict[str, str] | None = None,
+    storage_options: dict[str, Any] | None = None,
     table_schemas: Sequence[tuple[str, pa.Schema]] = (),
 ) -> BrowserState:
     fs, root_path = fsspec.core.url_to_fs(root_url, **(storage_options or {}))
@@ -378,6 +378,13 @@ def preview_file(
     offset: int = 0,
     token: str | None = None,
 ) -> PreviewPage:
+    view = state.fs
+    if isinstance(view, DataViewFileSystem) and not view.converts and view.row_limit is None and view.byte_limit is None:
+        entry = view.resolve(path)
+        if entry.facet == "table" and entry.form == "parquet" and entry.node.native_format is None:
+            # Asking the view for the file size would encode all rows.
+            rows = table_rows(view.source, entry.node.path, offset, state.preview_rows + 1, state.preview_bytes)
+            return _table_payload(state, path, {}, rows, offset)
     info = state.fs.info(path)
     source = as_source(state.fs)
     if source is not None:
@@ -608,7 +615,7 @@ class BrowserRequestHandler(BaseHTTPRequestHandler):
         return
 
     def _send_json(self, payload: dict[str, Any], status: HTTPStatus = HTTPStatus.OK) -> None:
-        data = json.dumps(payload).encode("utf-8")
+        data = json.dumps(payload, default=str).encode("utf-8")
         self.send_response(status)
         self.send_header("content-type", "application/json; charset=utf-8")
         self.send_header("content-length", str(len(data)))

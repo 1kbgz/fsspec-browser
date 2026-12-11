@@ -54,3 +54,25 @@ Select a table or view to browse metadata; choose **Preview** for rows. Use
 
 For your own database, pass its file path with `-o database=...`. Consult the
 [command-line reference](cli.md) for defaults and the scope of preview limits.
+
+## Browse daily manifest tables
+
+With a version of fsspec-data that provides `ManifestDataset`, start a browser
+for the live and archived partition roots.
+
+```python
+from fsspec_browser.web import create_server, create_state
+from fsspec_data import ManifestDataset
+
+prices = ManifestDataset({"live": "/data/prices/live", "archive": "s3://prices/archive"})
+state = create_state(
+    "dataview://",
+    storage_options={"source": prices, "mapping": {"table": ["parquet"], "metadata": ["json"]}},
+)
+with create_server("127.0.0.1", 8765, state) as server:
+    server.serve_forever()
+```
+
+Open `http://127.0.0.1:8765/`. Preview `rows.parquet` to page through dates
+in order with the member and generation beside each row. Open a date's
+`.metadata.json` file for its completion status and the reason it was selected.
