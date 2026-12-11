@@ -408,6 +408,13 @@
       "sha256": "7cb572d4a9535d81e1b9187f31d5e60c5459cb4d47f4c61b330d25da14002650"
     },
     {
+      "package": "fsspec_data",
+      "version": "0.14.0",
+      "path": "LICENSE",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-data/b3d94f49b9c7a89052fa3c7867b85ccf2bbd0b88/LICENSE",
+      "sha256": "7cb572d4a9535d81e1b9187f31d5e60c5459cb4d47f4c61b330d25da14002650"
+    },
+    {
       "package": "fsspec_rs",
       "version": "0.5.0",
       "path": "LICENSE",
