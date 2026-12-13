@@ -30,6 +30,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
 ]
 
 dependencies = [
@@ -137,14 +138,22 @@ skip = "*i686* *musllinux*"
 repair-wheel-command = "auditwheel repair --exclude 'libfsspec.so*' -w {dest_dir} {wheel}"
 
 [tool.cibuildwheel.macos]
+<<<<<<< before updating
 before-all = "cargo install cargo-bundle-licenses --version 4.2.0 --locked"
 environment = {PATH="$HOME/.cargo/bin:$PATH", CARGO_TERM_COLOR="always", MACOSX_DEPLOYMENT_TARGET=11.0}
+=======
+environment = {PATH="$HOME/.cargo/bin:$PATH", CARGO_TERM_COLOR="always", MACOSX_DEPLOYMENT_TARGET="11.0"}
+>>>>>>> after updating
 archs = "arm64"
 repair-wheel-command = "bash {project}/scripts/repair-macos-wheel.sh {delocate_archs} {dest_dir} {wheel}"
 
 [tool.cibuildwheel.windows]
+<<<<<<< before updating
 before-all = "cargo install cargo-bundle-licenses --version 4.2.0 --locked"
 environment = {PATH="$USERPROFILE\\.cargo\\bin;$PATH", CARGO_TERM_COLOR="always"}
+=======
+environment = {PATH="$UserProfile\\.cargo\\bin;$PATH", CARGO_TERM_COLOR="always"}
+>>>>>>> after updating
 skip = "*win32 *arm64"
 repair-wheel-command = "delvewheel repair --exclude fsspec.dll -w {dest_dir} {wheel}"
 
