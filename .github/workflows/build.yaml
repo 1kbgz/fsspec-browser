@@ -72,12 +72,8 @@ jobs:
       - name: Setup Node.js
         uses: actions-ext/node/setup@a5bad9410656f6e9bc4f506269d33e827d0e8b58
         with:
-<<<<<<< before updating
-          version: 22.x
-          pnpm_version: 10.28.2
-=======
           version: 24.x
->>>>>>> after updating
+          pnpm_version: 10.28.2
         if: matrix.target == 'native'
 
       - name: Install native pnpm executable (Windows)
