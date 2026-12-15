@@ -245,7 +245,7 @@ fn run_browser(py: Python<'_>, argv: Vec<String>) -> PyResult<()> {
 
 #[pymodule]
 fn fsspec_browser(_py: Python, m: &Bound<PyModule>) -> PyResult<()> {
-    registry::install();
+    registry::install()?;
     m.add_function(wrap_pyfunction!(registry::linked_to_libfsspec, m)?)?;
     m.add_function(wrap_pyfunction!(run_browser, m)?)?;
     Ok(())
