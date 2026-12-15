@@ -26,6 +26,10 @@ requirements. Dependency updates with new missing texts fail rather than reusing
 
 The fsspec-data 0.12.0, 0.13.0, 0.14.0 and fsspec-rs 0.5.0 entries use the repository LICENSE at the revision recorded in each crate. The Zarr crates, quick_cache, rayon_iter_concurrent_limit, snappy_src and unsafe_cell_slice use their repository license files at the corresponding revision. For blosc-src 0.3.8 the override supplies the BSD notice from its pinned c-blosc submodule. The wrapper declares BSD-3-Clause and does not distribute a separate license file.
 
+The 0.15.0 data crates and 0.6.0 filesystem crates use the LICENSE at each
+published revision. The notify and objc2 entries use the [same texts as
+fsspec-rs 0.6.0](https://github.com/1kbgz/fsspec-rs/blob/v0.6.0/rust/LICENSES.md).
+
 The winapi import-library crates omit license files and VCS metadata. Their published manifests,
 build scripts, and library sources match commit
 `9497609ef44cc9bcd16cd2411c0ee6ccaf5483aa` after newline normalization. The overrides retain the

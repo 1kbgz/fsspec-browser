@@ -609,6 +609,90 @@
       "path": "LICENCE-APACHE",
       "origin": "https://raw.githubusercontent.com/zarrs/zarrs/4751d388c0a5d3ceab01ad75eaca59d2bb21afa8/LICENCE-APACHE",
       "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "package": "fsspec_data",
+      "version": "0.15.0",
+      "path": "LICENSE",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-data/08e15d04923f5f3019fe680bd7c00e8636fa73d7/LICENSE",
+      "sha256": "7cb572d4a9535d81e1b9187f31d5e60c5459cb4d47f4c61b330d25da14002650"
+    },
+    {
+      "package": "fsspec_data_sys",
+      "version": "0.15.0",
+      "path": "LICENSE",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-data/08e15d04923f5f3019fe680bd7c00e8636fa73d7/LICENSE",
+      "sha256": "7cb572d4a9535d81e1b9187f31d5e60c5459cb4d47f4c61b330d25da14002650"
+    },
+    {
+      "package": "fsspec_rs",
+      "version": "0.6.0",
+      "path": "LICENSE",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-rs/183831b621c80fb643d49426d9a2b941e2ee9ca1/LICENSE",
+      "sha256": "342d89813d1d45d0ab63dd908ae9a43130f3c5ea52b2dd55726bda3deb7009ef"
+    },
+    {
+      "package": "fsspec_rs_bridge",
+      "version": "0.6.0",
+      "path": "LICENSE",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-rs/183831b621c80fb643d49426d9a2b941e2ee9ca1/LICENSE",
+      "sha256": "342d89813d1d45d0ab63dd908ae9a43130f3c5ea52b2dd55726bda3deb7009ef"
+    },
+    {
+      "package": "fsspec_sys",
+      "version": "0.6.0",
+      "path": "LICENSE",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-rs/183831b621c80fb643d49426d9a2b941e2ee9ca1/LICENSE",
+      "sha256": "342d89813d1d45d0ab63dd908ae9a43130f3c5ea52b2dd55726bda3deb7009ef"
+    },
+    {
+      "package": "notify",
+      "version": "8.2.2",
+      "path": "CC0-1.0",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-rs/183831b621c80fb643d49426d9a2b941e2ee9ca1/rust/license-overrides.json",
+      "sha256": "e0456cbab4f7b5e7203e678faff37eadbdfef02e822db3b7a52a1dd9d3dc514a"
+    },
+    {
+      "package": "objc2-core-foundation",
+      "version": "0.3.2",
+      "path": "Zlib",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-rs/183831b621c80fb643d49426d9a2b941e2ee9ca1/rust/license-overrides.json",
+      "sha256": "2e4d6f7b7efdc684bd1f4e37641d5506df756affcf4ab6774b5acbaf676af365"
+    },
+    {
+      "package": "objc2-core-foundation",
+      "version": "0.3.2",
+      "path": "Apache-2.0",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-rs/183831b621c80fb643d49426d9a2b941e2ee9ca1/rust/license-overrides.json",
+      "sha256": "30a36c3abe98325fbb87bc9af8e73d4f4ddd8452e60517aa96445b9b4f2ddff8"
+    },
+    {
+      "package": "objc2-core-foundation",
+      "version": "0.3.2",
+      "path": "MIT",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-rs/183831b621c80fb643d49426d9a2b941e2ee9ca1/rust/license-overrides.json",
+      "sha256": "1e051668a8341e20c9ba167a6b22d8f887613aaba6a36c07e4702638fce1db3b"
+    },
+    {
+      "package": "objc2-core-services",
+      "version": "0.3.2",
+      "path": "Zlib",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-rs/183831b621c80fb643d49426d9a2b941e2ee9ca1/rust/license-overrides.json",
+      "sha256": "2e4d6f7b7efdc684bd1f4e37641d5506df756affcf4ab6774b5acbaf676af365"
+    },
+    {
+      "package": "objc2-core-services",
+      "version": "0.3.2",
+      "path": "Apache-2.0",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-rs/183831b621c80fb643d49426d9a2b941e2ee9ca1/rust/license-overrides.json",
+      "sha256": "30a36c3abe98325fbb87bc9af8e73d4f4ddd8452e60517aa96445b9b4f2ddff8"
+    },
+    {
+      "package": "objc2-core-services",
+      "version": "0.3.2",
+      "path": "MIT",
+      "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-rs/183831b621c80fb643d49426d9a2b941e2ee9ca1/rust/license-overrides.json",
+      "sha256": "1e051668a8341e20c9ba167a6b22d8f887613aaba6a36c07e4702638fce1db3b"
     }
   ]
 }

@@ -1,4 +1,5 @@
 __version__ = "0.6.0"
 
-# The extension links libfsspec from the fsspec_rs package, which puts its lib/ on the DLL path.
+# Load both shared libraries before the extension, including on Windows.
+import fsspec_data
 import fsspec_rs
