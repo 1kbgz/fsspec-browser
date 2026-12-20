@@ -17,7 +17,11 @@ requirements-py:  ## install prerequisite python build requirements
 	uv pip install -r pyproject.toml --extra develop
 
 requirements-js:  ## install prerequisite javascript build requirements
+<<<<<<< before updating
 	cd js; pnpm install && pnpm exec playwright install
+=======
+	cd js && pnpm install && pnpm exec playwright install
+>>>>>>> after updating
 
 requirements-rs:  ## install prerequisite rust build requirements
 	make -C rust requirements
