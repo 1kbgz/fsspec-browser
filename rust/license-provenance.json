@@ -693,6 +693,27 @@
       "path": "MIT",
       "origin": "https://raw.githubusercontent.com/1kbgz/fsspec-rs/183831b621c80fb643d49426d9a2b941e2ee9ca1/rust/license-overrides.json",
       "sha256": "1e051668a8341e20c9ba167a6b22d8f887613aaba6a36c07e4702638fce1db3b"
+    },
+    {
+      "package": "flatbuffers",
+      "version": "26.12.11",
+      "path": "LICENSE",
+      "origin": "https://raw.githubusercontent.com/google/flatbuffers/2dd7856f43061de02fae4f41470149fe108dd1b8/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "package": "uuid-rng-internal",
+      "version": "1.30.0",
+      "path": "LICENSE-APACHE",
+      "origin": "https://raw.githubusercontent.com/uuid-rs/uuid/168eb39ed1e20b7d5c45c2e1ee4570015d6e11ca/LICENSE-APACHE",
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "package": "uuid-rng-internal",
+      "version": "1.30.0",
+      "path": "LICENSE-MIT",
+      "origin": "https://raw.githubusercontent.com/uuid-rs/uuid/168eb39ed1e20b7d5c45c2e1ee4570015d6e11ca/LICENSE-MIT",
+      "sha256": "436bc5a105d8e57dcd8778730f3754f7bf39c14d2f530e4cde4bd2d17a83ec3d"
     }
   ]
 }
