@@ -12,7 +12,7 @@ requirements. Dependency updates with new missing texts fail rather than reusing
 - alloc-stdlib 0.3.0: repository LICENSE at the published crate's VCS commit.
 - brotli 9.1.1: published LICENSE.BSD-3-Clause and LICENSE.MIT.
 - crc-catalog 2.5.0: published LICENSES/MIT.txt and LICENSES/Apache-2.0.txt.
-- flatbuffers 25.12.19: repository LICENSE at the published crate's VCS commit.
+- flatbuffers 25.12.19 and 26.12.11: repository LICENSE at the published crate's VCS commit.
 - fsspec_data 0.9.0: repository LICENSE at the published crate's VCS commit.
 - fsspec_rs, fsspec_rs_bridge, and fsspec_sys 0.3.0: shared repository LICENSE at each published crate's VCS commit.
 - jni 0.22.4, jni-macros 0.22.4, jni-sys-macros 0.4.1, and rustls-platform-verifier-android 0.2.0: repository LICENSE-MIT and LICENSE-APACHE at each published crate's VCS commit.
@@ -21,6 +21,7 @@ requirements. Dependency updates with new missing texts fail rather than reusing
 - ratatui-termina 0.1.0: workspace LICENSE at the published crate's VCS commit.
 - termina 0.3.3: published LICENSE-MPL.
 - thrift 0.17.0: repository LICENSE and NOTICE at the published crate's VCS commit.
+- uuid-rng-internal 1.30.0: repository LICENSE-APACHE and LICENSE-MIT at the published crate's VCS commit.
 - vtparse 0.6.2 and wezterm-input-types 0.1.0: repository LICENSE.md at each published crate's VCS commit.
 - winapi-i686-pc-windows-gnu and winapi-x86_64-pc-windows-gnu 0.4.0: original repository LICENSE-MIT and LICENSE-APACHE plus published source copyright notices.
 
