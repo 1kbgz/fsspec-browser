@@ -452,7 +452,7 @@ def test_schema_options_resolve_references(tmp_path):
         web._parse_args(["--schema", "*.csv"])
 
 
-def test_sessions_keep_server_table_schemas(tmp_path):
+def test_sessions_keep_storage_options_and_server_table_schemas(tmp_path):
     import pyarrow as pa
 
     from fsspec_browser import web
@@ -467,7 +467,7 @@ def test_sessions_keep_server_table_schemas(tmp_path):
         connection.request(
             "POST",
             "/api/session",
-            body=json.dumps({"path": str(tmp_path)}).encode(),
+            body=json.dumps({"path": str(tmp_path), "storage_options": {"auto_mkdir": False}}).encode(),
             headers={
                 "content-type": "application/json",
                 "host": f"127.0.0.1:{port}",
@@ -476,6 +476,7 @@ def test_sessions_keep_server_table_schemas(tmp_path):
         )
         assert connection.getresponse().status == 200
         assert server.state is not None
+        assert server.state.fs.auto_mkdir is False
         assert server.state.table_schemas == schemas
     finally:
         server.shutdown()

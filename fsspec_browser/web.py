@@ -673,7 +673,7 @@ class BrowserRequestHandler(BaseHTTPRequestHandler):
             page_size=self.server.page_size,
             preview_bytes=self.server.preview_bytes,
             preview_rows=self.server.preview_rows,
-            storage_options={str(key): str(value) for key, value in storage_options.items()},
+            storage_options=storage_options,
             table_schemas=self.server.table_schemas,
         )
         self._send_json(self._config_payload())
